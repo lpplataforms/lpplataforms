@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**lpplataforms/lpplataforms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá! Eu sou a Bruna Vanessa 👋
 
-Here are some ideas to get you started:
+💊 Farmacêutica | 🎓 Mestranda em Ciências da Saúde (FAMERP) | 💻 Inovação & Saúde Digital
+Sou farmacêutica apaixonada por conectar o cuidado em saúde com a tecnologia. Durante minha trajetória acadêmica e de pesquisa, desenvolvo soluções digitais voltadas à educação em saúde, adesão terapêutica e segurança do paciente.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projetos em Destaque
+
+
+📱 VigiMedix (anteriormente Be Value)
+
+Aplicativo voltado ao acompanhamento farmacoterapêutico de efeitos adversos em pacientes com câncer de cabeça e pescoço, alarmes de tomada de medicação e chatbot.
+• Minha atuação: Idealização clínica, estruturação funcional, validação de requisitos, testes , execução e documentação.
+• Parceria: Desenvolvido em colaboração interdisciplinar com dois alunos de Iniciação Científica da FATEC.
+• Tecnologias: Flutter / Dart.
+
+🤝 Parceria Interdisciplinar
+
+Este projeto é fruto de uma colaboração acadêmica entre a área da Saúde (FAMERP) e Tecnologia da Informação (FATEC), unindo a visão clínica às boas práticas de engenharia de software.
+
+👥 Equipe e Atribuições
+
+• Bruna Vanessa Martins Pereira Farmacêutica | Mestranda em Ciências da Saúde - FAMERP: Idealização do projeto, Figma Professional(teste de usabilidade UX/UI) estruturação das regras do projeto clínico, curadoria farmacológica, design de experiência, testes de usabilidade e documentação.
+• Carlos Daniel Xavier (Iniciação Científica - FATEC São José do Rio Preto): Suporte na arquitetura e desenvolvimento de software.
+• Fernando Euzébio Reis Soares (Iniciação Científica - FATEC São José do Rio Preto): Suporte do desenvolvimento do Chatbot.
+
+🎮 Labirinto HD Game
+
+Jogo educativo interativo desenvolvido para promover o conhecimento e a adesão ao tratamento de Hipertensão Arterial e Diabetes Mellitus.
+• Minha atuação: Concepção pedagógica, curadoria de informações farmacológicas e desenvolvimento completo.
+• Tecnologias: Flutter / Dart, Firebase Hosting.
+• Acesse e jogue: labirintohdgame.web.app
+
+🛠️ Tecnologias Utilizadas
+
+• Flutter & Dart (Interface e lógica do jogo)
+• Firebase Hosting (Publicação e hospedagem web)
+
+🔬 Áreas de Interesse
+
+• Saúde Digital (eHealth / mHealth)
+• Cuidado Farmacêutico Remoto 
+• Gamificação aplicada à Educação em Saúde
+• Farmacovigilância e Segurança do Paciente
+2. README para o repositório do jogo (labirinto-hd-game)
