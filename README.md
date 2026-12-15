@@ -9,7 +9,7 @@ Sou farmacêutica apaixonada por conectar o cuidado em saúde com a tecnologia. 
 
 📱 VigiMedix (anteriormente Be Value)
 
-Aplicativo voltado ao acompanhamento farmacoterapêutico de efeitos adversos em pacientes com câncer de cabeça e pescoço, alarmes de tomada de medicação e chatbot.
+Aplicativo referente ao acompanhamento farmacoterapêutico de efeitos adversos em pacientes com câncer de cabeça e pescoço, alarmes de tomada de medicação e chatbot.
 • Minha atuação: Idealização clínica, estruturação funcional, validação de requisitos, testes , execução e documentação.
 • Parceria: Desenvolvido em colaboração interdisciplinar com dois alunos de Iniciação Científica da FATEC.
 • Tecnologias: Flutter / Dart.
