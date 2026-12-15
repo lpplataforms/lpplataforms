@@ -29,7 +29,7 @@ Este projeto é fruto de uma colaboração acadêmica entre a área da Saúde (F
 Jogo educativo interativo desenvolvido para promover o conhecimento e a adesão ao tratamento de Hipertensão Arterial e Diabetes Mellitus.
 • Minha atuação: Concepção pedagógica, curadoria de informações farmacológicas e desenvolvimento completo.
 • Tecnologias: Flutter / Dart, Firebase Hosting.
-• Acesse e jogue: labirintohdgame.web.app
+• Acesse e jogue: https://labirintohdgame.web.app/
 Autoria: Bruna Vanessa Martins Pereira. lattles: https://lattes.cnpq.br/4183907236825042
 
 🛠️ Tecnologias Utilizadas
