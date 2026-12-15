@@ -20,9 +20,9 @@ Este projeto é fruto de uma colaboração acadêmica entre a área da Saúde (F
 
 👥 Equipe e Atribuições
 
-• Bruna Vanessa Martins Pereira Farmacêutica | Mestranda em Ciências da Saúde - FAMERP: Idealização do projeto, Figma Professional(teste de usabilidade UX/UI) estruturação das regras do projeto clínico, curadoria farmacológica, design de experiência, testes de usabilidade e documentação.
-• Carlos Daniel Xavier (Iniciação Científica - FATEC São José do Rio Preto): Suporte na arquitetura e desenvolvimento de software.
-• Fernando Euzébio Reis Soares (Iniciação Científica - FATEC São José do Rio Preto): Suporte do desenvolvimento do Chatbot.
+• Bruna Vanessa Martins Pereira Farmacêutica | Mestranda em Ciências da Saúde - FAMERP: Idealização do projeto, Figma (teste de usabilidade UX/UI) estruturação das regras do projeto clínico, curadoria farmacológica,testes de usabilidade , execução Flutter/Dart e documentação.
+• Carlos Daniel Xavier (Iniciação Científica - FATEC São José do Rio Preto): Suporte na arquitetura e desenvolvimento de software e chatbot.
+• Fernando Euzébio Reis Soares (Iniciação Científica - FATEC São José do Rio Preto): Suporte no desenvolvimento do software e chatbot.
 
 🎮 Labirinto HD Game
 
