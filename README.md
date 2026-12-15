@@ -30,6 +30,7 @@ Jogo educativo interativo desenvolvido para promover o conhecimento e a adesão 
 • Minha atuação: Concepção pedagógica, curadoria de informações farmacológicas e desenvolvimento completo.
 • Tecnologias: Flutter / Dart, Firebase Hosting.
 • Acesse e jogue: labirintohdgame.web.app
+Autoria: Bruna Vanessa Martins Pereira. lattles: https://lattes.cnpq.br/4183907236825042
 
 🛠️ Tecnologias Utilizadas
 
